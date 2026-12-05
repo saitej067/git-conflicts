@@ -1,3 +1,1 @@
-# Git journey
-
-Conflict practice repository.
+Updated from Jenkins pipeline
